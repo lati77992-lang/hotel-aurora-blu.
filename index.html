@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hotel Aurora Blu — Dubrovnik | Boutique hotel s pogledom na more</title>
+  <meta name="description" content="Hotel Aurora Blu — boutique hotel u srcu Dubrovnika. Luksuzne sobe, rooftop bar, dalmatinska kuhinja i mali wellness. Rezervirajte sada.">
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    :root{--accent:#0e6ea6;--accent-2:#0b4d78;--bg:#f7f9fb;--text:#223}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:var(--text); background:var(--bg);}
+    header{background:linear-gradient(90deg,rgba(14,110,166,.95),rgba(11,77,120,.9)); color:white; padding:18px 24px; position:sticky; top:0; z-index:1000}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:700;letter-spacing:1px}
+    .navlinks a{color:white;margin-left:18px;text-decoration:none;font-weight:600}
+    .hero{display:flex;gap:24px;align-items:center;padding:48px 0}
+    .hero .text{flex:1}
+    .hero h1{font-size:34px;margin:0 0 8px}
+    .hero p{margin:0 0 18px;font-size:16px}
+    .cta{background:white;color:var(--accent);padding:12px 18px;border-radius:8px;font-weight:700;text-decoration:none}
+    .hero .image{flex:1}
+    .card{background:white;border-radius:12px;padding:18px;box-shadow:0 8px 20px rgba(0,0,0,.06)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    h2{margin-top:0}
+    .room{display:flex;gap:12px}
+    .room img{width:120px;height:80px;object-fit:cover;border-radius:8px}
+    footer{padding:28px 0;margin-top:36px;background:#0b2540;color:#dbeaf6}
+    .small{font-size:14px;color:#6b7480}
+    form input, form textarea, form select{width:100%;padding:10px;border-radius:8px;border:1px solid #d9e2ea;margin-top:8px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:700}
+    @media(max-width:760px){.hero{flex-direction:column}.hero h1{font-size:26px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Hotel <span style="color:#ffd27d">Aurora</span> Blu</div>
+        <div class="navlinks">
+          <a href="#home">Početna</a>
+          <a href="#rooms">Sobe &amp; Suite</a>
+          <a href="#dining">Gastronomija</a>
+          <a href="#wellness">Wellness &amp; Usluge</a>
+          <a href="#contact">Kontakt &amp; Rezervacije</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- STRANICA 1: Početna -->
+    <section id="home" class="hero">
+      <div class="text">
+        <div class="card">
+          <h1>Dobrodošli u Hotel Aurora Blu</h1>
+          <p>Boutique hotel u samom srcu Dubrovnika, s pogledom na Jadran. Spoj dalmatinske tradicije, suvremenog dizajna i personalizirane usluge.</p>
+          <p class="small">Rooftop bar • Danregionalna kuhinja • Mali wellness • Privatni transferi</p>
+          <div style="margin-top:16px">
+            <a class="cta" href="#contact">Rezervirajte odmah</a>
+            <a class="btn" href="#rooms" style="margin-left:12px">Pogledajte sobe</a>
+          </div>
+        </div>
+      </div>
+      <div class="image card">
+        <img src="https://placehold.co/800x500?text=Aurora+Blu+hero" alt="Hotel Aurora Blu" style="width:100%;height:300px;object-fit:cover;border-radius:8px">
+      </div>
+    </section>
+
+    <!-- STRANICA 2: Sobe & Suite -->
+    <section id="rooms" style="margin-top:28px">
+      <div class="card">
+        <h2>Sobe &amp; Suite</h2>
+        <p>40 moderno uređenih soba, od elegantnih standardnih do prostranih suiteva s panoramskim pogledom na more.</p>
+        <div class="grid" style="margin-top:12px">
+          <div class="room">
+            <img src="https://placehold.co/400x300?text=Standard+Soba" alt="Standard soba">
+            <div>
+              <h3>Standardna soba</h3>
+              <p class="small">20–25 m² • Queen ili twin • Kupaonica s tušem • Besplatan Wi-Fi</p>
+              <p><strong>Cijena:</strong> 180–220 € / noć (sezona)</p>
+            </div>
+          </div>
+
+          <div class="room">
+            <img src="https://placehold.co/400x300?text=Superior" alt="Superior soba">
+            <div>
+              <h3>Superior</h3>
+              <p class="small">25–30 m² • Balkon s pogledom na grad ili more • Mini bar</p>
+              <p><strong>Cijena:</strong> 240–290 € / noć</p>
+            </div>
+          </div>
+
+          <div class="room">
+            <img src="https://placehold.co/400x300?text=Suite" alt="Suite">
+            <div>
+              <h3>Luksuzni suite</h3>
+              <p class="small">40–55 m² • Odvojeni dnevni boravak • Panoramski pogled • Jacuzzi u nekim suitevima</p>
+              <p><strong>Cijena:</strong> 350–450 € / noć</p>
+            </div>
+          </div>
+        </div>
+
+        <hr style="margin:18px 0">
+        <h4>Usluge u sobama</h4>
+        <ul>
+          <li>Daily housekeeping & turndown service</li>
+          <li>Smart TV, Brzi Wi-Fi</li>
+          <li>Local amenities: eko kozmetika, refillable water stations</li>
+          <li>Privatni transfer i concierge usluge</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STRANICA 3: Gastronomija -->
+    <section id="dining" style="margin-top:28px">
+      <div class="card">
+        <h2>Gastronomija</h2>
+        <p>Naša kuhinja slavi dalmatinske okuse — svježe ribe, maslinovo ulje, lokalno povrće i autentični deserti.</p>
+        <div class="grid" style="margin-top:12px">
+          <div>
+            <h3>Restoran "Mare &amp; Stone"</h3>
+            <p class="small">Fine dining iskustvo s degustacijskim i à la carte menijem. Otvoreno za doručak, ručak i večeru.</p>
+            <p><strong>Primjeri jela:</strong> Brudet od bijele ribe, pečeni lokrum brancin, domaće tjestenine s plodovima mora.</p>
+          </div>
+
+          <div>
+            <h3>Rooftop bar "Aurora Sky"</h3>
+            <p class="small">Cocktail bar s panoramskim pogledom — savršeno za zalazak sunca i večernji lounge.</p>
+            <p><strong>Posebno:</strong> signature koktel "Blue Aurora", lokalne vinske karte.</p>
+          </div>
+
+          <div>
+            <h3>Posebne ponude</h3>
+            <ul>
+              <li>Romantični paket — večera za dvoje + poklon dobrodošlice</li>
+              <li>Tematske gastronomske večeri svaki tjedan</li>
+              <li>Kulinarske radionice s chefom</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRANICA 4: Wellness & Usluge -->
+    <section id="wellness" style="margin-top:28px">
+      <div class="card">
+        <h2>Wellness &amp; Usluge</h2>
+        <p>Mali, ali pažljivo osmišljen wellness centar s bazenom na krovu, masažama i wellness tretmanima iz lokalne ponude.</p>
+        <div class="grid" style="margin-top:12px">
+          <div>
+            <h3>Wellness</h3>
+            <p class="small">Sauna, masaže na zahtjev, tretmani lica i tijela s lokalnim esencijama.</p>
+          </div>
+          <div>
+            <h3>Bazen &amp; Rooftop</h3>
+            <p class="small">Infinity bazen na krovu s ležaljkama i barom; odličan za foto-momente i večernje koktele.</p>
+          </div>
+          <div>
+            <h3>Poslovne &amp; događanja</h3>
+            <p class="small">Mala dvorana za do 60 osoba za privatne evente, team building i intimna vjenčanja.</p>
+          </div>
+        </div>
+
+        <hr style="margin:18px 0">
+        <h4>Dodatne usluge</h4>
+        <ul>
+          <li>Concierge 24/7</li>
+          <li>Transfer od/do zračne luke</li>
+          <li>Organizirane ture i privatni vodiči</li>
+          <li>Pranje rublja i poslovni centar</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STRANICA 5: Kontakt & Rezervacije -->
+    <section id="contact" style="margin-top:28px">
+      <div class="card">
+        <h2>Kontakt &amp; Rezervacije</h2>
+        <div class="grid" style="align-items:start">
+          <div>
+            <h3>Kontakt</h3>
+            <p class="small">Adresa: Ul. Stradun 12, 20000 Dubrovnik, Hrvatska</p>
+            <p class="small">Telefon: +385 20 123 456</p>
+            <p class="small">Email: <a href="mailto:info@aurorablu.hr">info@aurorablu.hr</a></p>
+            <p class="small">Radno vrijeme recepcije: 00:00–24:00</p>
+
+            <h4 style="margin-top:12px">Politike</h4>
+            <ul>
+              <li>Check-in: od 15:00 • Check-out: do 11:00</li>
+              <li>Otkaži besplatno do 7 dana prije dolaska (osim promotivnih tarifa)</li>
+              <li>Kućni ljubimci: dozvoljeni uz nadoplatu i najavu</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Brza rezervacija</h3>
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+              <label>Ime i prezime<input type="text" id="name" required placeholder="Vaše ime"></label>
+              <label>Email<input type="email" id="email" required placeholder="email@primjer.com"></label>
+              <label>Tip sobe<select id="roomType"><option>Standardna</option><option>Superior</option><option>Suite</option></select></label>
+              <label>Datum dolaska<input type="date" id="arrival" required></label>
+              <label>Broj noćenja<input type="number" id="nights" min="1" value="2"></label>
+              <label>Poruka<textarea id="message" rows="3" placeholder="Posebne napomene (npr. alergije, poseban zahtjev)"></textarea></label>
+              <div style="margin-top:8px"><button class="btn" type="submit">Pošalji upit</button></div>
+            </form>
+            <p class="small" style="margin-top:8px">Napomena: Ovaj formular šalje upit — potvrdu i plaćanje obavlja naša rezervacijska služba.</p>
+          </div>
+        </div>
+
+        <hr style="margin:18px 0">
+        <h4>Kako do nas</h4>
+        <p class="small">Nalazimo se 10 minuta hoda od stare gradske jezgre i 20 minuta vožnje od Zračne luke Dubrovnik (DBV). Pružamo i privatne transfere.</p>
+
+        <div style="margin-top:12px">
+          <img src="https://placehold.co/1000x300?text=Map+placeholder" alt="mapa" style="width:100%;border-radius:8px;object-fit:cover">
+        </div>
+
+      </div>
+    </section>
+
+    <footer style="margin-top:28px">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div>
+            <strong>Hotel Aurora Blu</strong>
+            <div class="small">© "Aurora Blu" d.o.o. Sva prava pridržana.</div>
+          </div>
+          <div class="small">Pratite nas: Instagram • Facebook • TripAdvisor</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function handleBooking(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const room = document.getElementById('roomType').value;
+      const arrival = document.getElementById('arrival').value;
+      const nights = document.getElementById('nights').value;
+      alert(`Hvala ${name}! Poslali smo upit za ${room} od ${arrival} na ${nights} noći. Odgovorit ćemo na ${email} u najkraćem roku.`);
+      document.getElementById('bookingForm').reset();
+    }
+  </script>
+</body>
+    </html>
